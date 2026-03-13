@@ -35,7 +35,7 @@ Backend Framework
 
 Artificial Intelligence  
 ➤ LangChain  
-➤ Ollama (LLM3 Model) — Runs locally  
+➤ Ollama (llama3 Model) — Runs locally  
 ➤ Retrieval Augmented Generation (RAG)
 
 Vector Database  
@@ -76,7 +76,7 @@ User Asks Question
 ->
 Relevant PDF Content Retrieved
 ->
-LLM Generates Answer Based on PDF Onl
+LLM Generates Answer Based on PDF Only
 
 
 
