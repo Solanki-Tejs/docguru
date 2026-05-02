@@ -221,5 +221,24 @@ DocGuru = PDF + Local AI + Smart Question Answering
 Simple. Private. Powerful. Useful.
 
 ---
+<div align="center">
+ 
+<h2>Contributors</h2>
 
-
+ <table>
+   <tr>
+     <td align="center">
+       <a href="https://github.com/viren1023">
+         <img src="https://github.com/viren1023.png" width="80px;" alt="viren1023"/><br />
+         <sub><b>viren1023</b></sub>
+       </a>
+     </td>
+     <td align="center">
+       <a href="https://github.com/Solanki-Tejs">
+         <img src="https://github.com/Solanki-Tejs.png" width="80px;" alt="Solanki-Tejs"/><br />
+         <sub><b>Solanki-Tejs</b></sub>
+       </a>
+     </td>
+   </tr>
+ </table>
+</div>
